@@ -1,7 +1,7 @@
 # Nutzungsvereinbarung & Urheberrechtshinweis (EULA / Terms of Use)
 ## 1. Allgemeine Bestimmungen
 
-Diese Nutzungsvereinbarung („Vereinbarung“) regelt die Nutzung der Webseite (Bußgeldrechner) des Entwicklers (https://github.com/Buli1887live). Durch die Installation, Nutzung oder das Herunterladen der Software erklärt sich der Nutzer („Sie“) mit den folgenden Bestimmungen einverstanden.
+Diese Nutzungsvereinbarung regelt die Nutzung der Webseite [Bußgeldrechner](https://bgr.fzmn.de/) des Entwicklers [Buli1887_live](https://github.com/Buli1887live). Durch die Installation, Nutzung oder das Herunterladen der Software erklärt sich der Nutzer („Sie“) mit den folgenden Bestimmungen einverstanden.
 Wenn Sie mit diesen Bedingungen nicht einverstanden sind, dürfen Sie die Software nicht verwenden.
 
 ## 2. Eigentumsrechte & Urheberrecht
