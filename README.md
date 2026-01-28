@@ -53,7 +53,7 @@ Sollten einzelne Bestimmungen dieser Vereinbarung unwirksam sein, bleibt die Wir
 Bei rechtlichen oder technischen Fragen zur Software wenden Sie sich bitte an:
 
 [Buli1887_live](https://github.com/Buli1887live)\
-E-Mail: [dev@fzmn.de](mailto:dev@fzmn.de)
+E-Mail: [dev@fzmn.de](mailto:dev@fzmn.de)\
 Webseite: https://fzmn.de/
 
 
